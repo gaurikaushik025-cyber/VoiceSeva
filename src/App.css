@@ -1,0 +1,251 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #f6f8ff;
+  color: #17213b;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: white;
+  box-shadow: 0 2px 15px #0000000b;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 800;
+  color: #2856bd;
+}
+
+.team {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.navbar select {
+  padding: 10px;
+  border: 1px solid #dce3f1;
+  border-radius: 10px;
+  background: white;
+}
+
+.hero {
+  text-align: center;
+  padding: 75px 20px 65px;
+  background: linear-gradient(135deg, #eaf0ff, #f9faff);
+}
+
+.tag {
+  color: #3264d5;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 7vw, 70px);
+  margin: 20px 0;
+  line-height: 1.1;
+}
+
+.hero h1 span {
+  color: #3264d5;
+}
+
+.hero > p {
+  color: #64748b;
+  max-width: 550px;
+  margin: auto;
+  line-height: 1.7;
+}
+
+.mic-section {
+  margin: 45px auto 0;
+}
+
+.mic-button {
+  width: 105px;
+  height: 105px;
+  border: none;
+  border-radius: 50%;
+  background: #3264d5;
+  color: white;
+  font-size: 42px;
+  cursor: pointer;
+  box-shadow: 0 10px 35px #3264d555;
+  transition: 0.3s;
+}
+
+.mic-button:hover {
+  transform: scale(1.08);
+}
+
+.mic-button.active {
+  background: #e34b58;
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  50% {
+    box-shadow: 0 0 0 18px #e34b5822;
+  }
+}
+
+.mic-section h3 {
+  margin-top: 18px;
+  font-size: 23px;
+}
+
+.mic-section p {
+  color: #64748b;
+  margin-top: 8px;
+}
+
+.language-note {
+  color: #3264d5;
+  font-size: 13px;
+  margin-top: 15px;
+}
+
+.services {
+  padding: 65px 8%;
+}
+
+.section-heading h2 {
+  font-size: 30px;
+  margin-top: 12px;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.service-card {
+  padding: 25px;
+  background: white;
+  border: 1px solid #e7ebf5;
+  border-radius: 18px;
+  box-shadow: 0 5px 20px #17213b08;
+  transition: 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px #17213b12;
+}
+
+.service-icon {
+  font-size: 35px;
+}
+
+.service-card h3 {
+  margin: 18px 0 10px;
+  font-size: 18px;
+}
+
+.service-card p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.6;
+  min-height: 65px;
+}
+
+.service-card button,
+.conversation button,
+.assistant button {
+  background: #3264d5;
+  color: white;
+  border: none;
+  padding: 12px 17px;
+  border-radius: 9px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: 15px;
+}
+
+.conversation {
+  max-width: 850px;
+  margin: 30px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 15px;
+  border: 1px solid #e7ebf5;
+}
+
+.conversation h3 {
+  margin: 12px 0;
+}
+
+.conversation p {
+  color: #52617b;
+  line-height: 1.7;
+}
+
+.assistant {
+  text-align: center;
+  padding: 50px 20px;
+  background: #eaf0ff;
+}
+
+.assistant p {
+  margin-top: 12px;
+  color: #64748b;
+}
+
+footer {
+  text-align: center;
+  padding: 35px 15px;
+  background: #17213b;
+  color: white;
+  line-height: 2;
+}
+
+footer small {
+  color: #cbd5e1;
+}
+
+@media (max-width: 850px) {
+  .service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .navbar {
+    padding: 16px;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .services {
+    padding: 45px 20px;
+  }
+
+  .hero {
+    padding-top: 55px;
+  }
+
+  .conversation {
+    margin: 20px;
+  }
+}
