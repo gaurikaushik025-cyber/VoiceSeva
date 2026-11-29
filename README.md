@@ -1,17 +1,17 @@
-# 🎙️ VoiceSeva
+#  VoiceSeva
 ### Your Voice, Your Access
 
 **VoiceSeva** is a multilingual, voice-based civic services assistant designed to make access to public services easier, more accessible, and user-friendly.
 
 Our goal is to reduce language and accessibility barriers by allowing users to interact with civic service information through voice-based assistance.
 
-## 🌟 Project Overview
+##  Project Overview
 
 Accessing civic services can be challenging for people who face language barriers, digital literacy limitations, or difficulties navigating traditional online platforms.
 
 VoiceSeva aims to simplify this experience through a voice-first, multilingual interface.
 
-## 🎯 Objectives
+##  Objectives
 
 - Make civic service information easier to access.
 - Support multilingual interactions.
@@ -19,17 +19,17 @@ VoiceSeva aims to simplify this experience through a voice-first, multilingual i
 - Improve digital accessibility and inclusion.
 - Simplify navigation of civic service information.
 
-## ✨ Proposed Features
+##  Proposed Features
 
-- 🎤 Voice-based interaction
-- 🌐 Multilingual assistance
-- 🏛️ Civic service information support
-- ♿ Accessible and user-friendly interface
-- 💬 Simple conversational experience
+-  Voice-based interaction
+-  Multilingual assistance
+-  Civic service information support
+-  Accessible and user-friendly interface
+-  Simple conversational experience
 
 *These are proposed project capabilities; implementation status will be updated as development progresses.*
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 - **Frontend:** React.js
 - **Build Tool:** Vite
@@ -37,7 +37,7 @@ VoiceSeva aims to simplify this experience through a voice-first, multilingual i
 - **Programming Language:** JavaScript
 - **Version Control:** Git and GitHub
 
-## 🚀 Getting Started
+##  Getting Started
 
 Follow these steps to run VoiceSeva locally.
 
@@ -75,7 +75,7 @@ Follow these steps to run VoiceSeva locally.
 
 5. Open the local URL displayed in your terminal.
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 VoiceSeva/
@@ -92,7 +92,7 @@ VoiceSeva/
 └── vite.config.js
 ```
 
-## 🔮 Future Scope
+##  Future Scope
 
 - Expand language support.
 - Integrate speech recognition and voice responses.
@@ -100,7 +100,7 @@ VoiceSeva/
 - Improve accessibility for diverse users.
 - Explore integration with relevant public-service platforms.
 
-## 👩‍💻 Project Information
+##  Project Information
 
 **Project Name:** VoiceSeva
 
